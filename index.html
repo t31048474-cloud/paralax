@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoddyCamp — Kelajak kodi · Parallax</title>
+<meta name="description" content="CoddyCamp IT akademiyasi: dasturlash, grafik dizayn va robototexnika 7–17 yoshli bolalar uchun. Parallax sayt, haqiqiy suratlar.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="ld-count"><span id="ldNum">0</span></div>
+  <div class="ld-word">CoddyCamp</div>
+  <div class="ld-fill" id="ldFill"></div>
+</div>
+
+<header class="top">
+  <a href="#hero" class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#FF4D12"/><path d="M14 34 L28 20 L36 28 L28 36" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 30 L36 44 L28 36 L36 28" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity=".85"/></svg><span>coddycamp</span></a>
+  <nav class="links">
+    <a href="#courses" data-i18n="nav1">Kurslar</a>
+    <a href="#day" data-i18n="nav2">Bir kun</a>
+    <a href="#mentors" data-i18n="nav3">Ustozlar</a>
+    <a href="#branches" data-i18n="nav4">Filiallar</a>
+  </nav>
+  <div class="top-r">
+    <button class="lng" id="lng">RU</button>
+    <a href="#cta" class="pill" data-i18n="nav_btn">Sinov darsi</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO: layered cutouts -->
+<section id="hero" class="hero">
+  <div class="layer l-word" data-depth="0.15">
+    <span class="hw hw-l" data-i18n="h_w1">KELA</span><span class="hw hw-r" data-i18n="h_w2">JAK</span>
+  </div>
+  <div class="layer l-girl" data-depth="0.35"><img src="assets/img/girl.png" alt="CoddyCamp o‘quvchisi"></div>
+  <div class="layer l-kid" data-depth="0.55"><img src="assets/img/kid.png" alt="CoddyCamp o‘quvchisi"></div>
+  <img class="mas m1" src="assets/img/mascot-code.png" alt="" data-depth="0.9">
+  <img class="mas m2" src="assets/img/mascot-design.png" alt="" data-depth="1.1">
+  <img class="mas m3" src="assets/img/mascot-robot.png" alt="" data-depth="0.8">
+  <div class="hero-front">
+    <div class="hf-l">
+      <p class="kicker" data-i18n="h_kick">IT-akademiya bolalar uchun · 7–17 yosh</p>
+      <h1 class="hf-t"><span data-i18n="h_t1">Kodi</span> <em data-i18n="h_t2">shu yerda</em> <span data-i18n="h_t3">yoziladi.</span></h1>
+    </div>
+    <div class="hf-r">
+      <p data-i18n="h_sub">Dasturlash, grafik dizayn va robototexnika — Toshkentdagi 6 ta filialda.</p>
+      <a href="#cta" class="btn-dark" data-i18n="h_btn">Bepul konsultatsiya →</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span data-i18n="scroll">aylantiring</span><i></i></div>
+</section>
+
+<!-- CIRCLE REVEAL -->
+<section class="reveal" id="reveal">
+  <div class="rv-stick">
+    <div class="rv-circle" id="rvCircle"><img src="assets/img/class1.webp" alt="CoddyCamp darsi" id="rvImg"></div>
+    <div class="rv-text">
+      <h2 data-i18n="rv_t"><b>3000+</b> bola har hafta shu yerda kelajak kasbini o‘rganadi</h2>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="band" aria-hidden="true">
+  <div class="band-track" id="band"><span data-i18n="band">Dasturlash ✦ Grafik dizayn ✦ Robototexnika ✦ 7–17 yosh ✦ 6 ta filial ✦ COIN tizimi ✦ </span></div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="ab-grid">
+    <div class="ab-txt">
+      <p class="eyebrow" data-i18n="a_tag">(01) Biz haqimizda</p>
+      <h2 class="big" data-i18n="a_t">Bola o‘zi qiziqib keladigan akademiya</h2>
+      <p class="lead" data-i18n="a_p">Har bir dars — kichik loyiha. Ustozlar va yordamchi ustozlar bolani tushunmagan mavzusini birga ko‘rib chiqadi, psixolog-metodist esa kurslarni tushunarli va qiziqarli qilib tuzadi.</p>
+      <div class="stats">
+        <div><b><span class="cnt" data-to="3000">0</span>+</b><span data-i18n="s1">o‘quvchi</span></div>
+        <div><b><span class="cnt" data-to="5000">0</span>+</b><span data-i18n="s2">bitiruvchi</span></div>
+        <div><b><span class="cnt" data-to="60">0</span>+</b><span data-i18n="s3">ustoz</span></div>
+        <div><b><span class="cnt" data-to="6">0</span></b><span data-i18n="s4">filial</span></div>
+      </div>
+    </div>
+    <div class="ab-ph">
+      <div class="frame f-tall"><img src="assets/img/hallv.webp" alt="" class="inner"></div>
+      <div class="frame f-small"><img src="assets/img/coinshop.webp" alt="COIN shop" class="inner"></div>
+      <span class="sticker" data-i18n="coin">COIN shop — mukofotlar do‘koni</span>
+    </div>
+  </div>
+</section>
+
+<!-- STACKED COURSES -->
+<section class="courses" id="courses">
+  <div class="cs-head">
+    <p class="eyebrow" data-i18n="c_tag">(02) Yo‘nalishlar</p>
+    <h2 class="big" data-i18n="c_t">Uchta yo‘nalish — bitta akademiya</h2>
+  </div>
+  <div class="stack">
+    <article class="card" style="--bg:#FF4D12;--fg:#fff">
+      <div class="card-txt">
+        <span class="card-n">01</span>
+        <h3 data-i18n="c1_t">Dasturlash</h3>
+        <p data-i18n="c1_d">Sayt va o‘yinlar yaratamiz: Scratch’dan Python va JavaScript’gacha. Mantiq va muammolarni hal qilish ko‘nikmasi rivojlanadi.</p>
+        <ul><li>Scratch</li><li>Python</li><li>HTML · CSS · JS</li></ul>
+      </div>
+      <div class="card-ph"><img src="assets/img/class2.webp" alt="" class="inner"><img class="card-mas" src="assets/img/mascot-code.png" alt=""></div>
+    </article>
+    <article class="card" style="--bg:#2F5BFF;--fg:#fff">
+      <div class="card-txt">
+        <span class="card-n">02</span>
+        <h3 data-i18n="c2_t">Grafik dizayn</h3>
+        <p data-i18n="c2_d">Logotip, banner va vizitkalar. Ijodiy fikrlash, rang va kompozitsiyani his qilish rivojlanadi.</p>
+        <ul><li>Figma</li><li>Photoshop</li><li>Illustrator</li></ul>
+      </div>
+      <div class="card-ph"><img src="assets/img/class3.webp" alt="" class="inner"><img class="card-mas" src="assets/img/mascot-design.png" alt=""></div>
+    </article>
+    <article class="card" style="--bg:#121212;--fg:#fff">
+      <div class="card-txt">
+        <span class="card-n">03</span>
+        <h3 data-i18n="c3_t">Robototexnika</h3>
+        <p data-i18n="c3_d">Robotlarni yig‘amiz, dasturlaymiz va harakatlantiramiz. Muhandislik tafakkuri va sabr rivojlanadi.</p>
+        <ul><li>Arduino</li><li>LEGO</li><li data-i18n="c3_s">Sensorlar</li></ul>
+      </div>
+      <div class="card-ph"><img src="assets/img/robo1.webp" alt="" class="inner"><img class="card-mas" src="assets/img/mascot-robot.png" alt=""></div>
+    </article>
+  </div>
+</section>
+
+<!-- HORIZONTAL DAY -->
+<section class="day" id="day">
+  <div class="day-stick">
+    <div class="day-head">
+      <p class="eyebrow" data-i18n="d_tag">(03) Bir kun CoddyCamp’da</p>
+      <h2 class="big" data-i18n="d_t">Suratlarda — haqiqiy kun</h2>
+    </div>
+    <div class="day-track" id="dayTrack">
+      <figure class="dp w1"><div><img src="assets/img/building2.webp" alt="" class="hx"></div><figcaption data-i18n="d1">09:00 · Akademiya eshiklari ochiladi</figcaption></figure>
+      <figure class="dp w2"><div><img src="assets/img/int1.webp" alt="" class="hx"></div><figcaption data-i18n="d2">Keng, yorug‘ zallar</figcaption></figure>
+      <figure class="dp w3"><div><img src="assets/img/class5.webp" alt="" class="hx"></div><figcaption data-i18n="d3">Dars — guruhda ishlash</figcaption></figure>
+      <figure class="dp w2"><div><img src="assets/img/robotkid.webp" alt="" class="hx"></div><figcaption data-i18n="d4">Birinchi robot harakatga keldi</figcaption></figure>
+      <figure class="dp w1"><div><img src="assets/img/google.webp" alt="" class="hx"></div><figcaption data-i18n="d5">“Google” xonasi</figcaption></figure>
+      <figure class="dp w3"><div><img src="assets/img/class8.webp" alt="" class="hx"></div><figcaption data-i18n="d6">Ustoz bilan loyiha ustida</figcaption></figure>
+      <figure class="dp w2"><div><img src="assets/img/coinshop.webp" alt="" class="hx"></div><figcaption data-i18n="d7">COIN’larni sovg‘aga almashtiramiz</figcaption></figure>
+      <figure class="dp w1"><div><img src="assets/img/robo2.webp" alt="" class="hx"></div><figcaption data-i18n="d8">Hackathon tayyorgarligi</figcaption></figure>
+      <div class="dp-end"><span data-i18n="d_end">Ertaga ham kelamiz!</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENTORS expanding -->
+<section class="mentors" id="mentors">
+  <div class="mt-head">
+    <p class="eyebrow" data-i18n="m_tag">(04) Ustozlar</p>
+    <h2 class="big" data-i18n="m_t">Superkuchli ustozlar</h2>
+  </div>
+  <div class="mt-row" id="mtRow">
+    <article class="mt on"><img src="assets/img/t-gulnoza.webp" alt="Gulnoza"><div class="mt-info"><h4>Gulnoza</h4><span data-i18n="r_web">Veb-dasturlash</span><p data-i18n="m_gulnoza">Darsdan keyin bolalar “Biz buni uddaladik!” degan his bilan chiqadi.</p></div></article>
+    <article class="mt"><img src="assets/img/t-bobur.webp" alt="Bobur"><div class="mt-info"><h4>Bobur</h4><span data-i18n="r_web">Veb-dasturlash</span><p data-i18n="m_bobur">Saytni shaxsiy mini-olamga aylantirishni ko‘rsatadi.</p></div></article>
+    <article class="mt"><img src="assets/img/t-asadbek.webp" alt="Asadbek"><div class="mt-info"><h4>Asadbek</h4><span data-i18n="r_design">Grafik dizayn</span><p data-i18n="m_asadbek">Tanqidni shunchalik muloyim aytadiki, bola ishini yanada yaxshilagisi keladi.</p></div></article>
+    <article class="mt"><img src="assets/img/t-ahmad.webp" alt="Ahmad"><div class="mt-info"><h4>Ahmad</h4><span data-i18n="r_web">Veb-dasturlash</span><p data-i18n="m_ahmad">Hammasi o‘yin, chaqiriq va do‘stona raqobat ruhida.</p></div></article>
+    <article class="mt"><img src="assets/img/t-kamoliddin.webp" alt="Kamoliddin"><div class="mt-info"><h4>Kamoliddin</h4><span data-i18n="r_robot">Robototexnika</span><p data-i18n="m_kamoliddin">Robot ishlamasa — xafa bo‘lmaymiz, yechim izlaymiz.</p></div></article>
+  </div>
+</section>
+
+<!-- PARENTS -->
+<section class="voices" id="voices">
+  <p class="eyebrow" data-i18n="v_tag">(05) Ota-onalar</p>
+  <div class="vc-quote"><blockquote id="vcQ"></blockquote></div>
+  <div class="vc-faces" id="vcFaces">
+    <button class="on"><img src="assets/img/p1.webp" alt=""></button>
+    <button><img src="assets/img/p2.webp" alt=""></button>
+    <button><img src="assets/img/p3.webp" alt=""></button>
+    <button><img src="assets/img/p4.webp" alt=""></button>
+    <button><img src="assets/img/p5.webp" alt=""></button>
+  </div>
+</section>
+
+<!-- INSTAGRAM MOSAIC -->
+<section class="gram" id="gram">
+  <div class="gr-head">
+    <div>
+      <p class="eyebrow">(06) Instagram</p>
+      <h2 class="big">@coddycamp_it_akademiya</h2>
+    </div>
+    <a href="https://www.instagram.com/coddycamp_it_akademiya/" target="_blank" rel="noopener" class="btn-dark"><span data-i18n="g_btn">Instagram’da ko‘rish</span> ↗</a>
+  </div>
+  <div class="gr-cols" id="grCols"></div>
+</section>
+
+<!-- BRANCHES -->
+<section class="branches" id="branches">
+  <div class="br-head">
+    <p class="eyebrow" data-i18n="b_tag">(07) Filiallar</p>
+    <h2 class="big" data-i18n="b_t">Toshkent bo‘ylab 6 ta filial</h2>
+  </div>
+  <div class="br-grid" id="brGrid"></div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <h2 class="big" data-i18n="f_t">Ko‘p beriladigan savollar</h2>
+  <div class="faq-list">
+    <details><summary data-i18n="f1q">Necha yoshdan qabul qilasiz?</summary><p data-i18n="f1a">7 yoshdan 17 yoshgacha bo‘lgan bolalarni qabul qilamiz.</p></details>
+    <details><summary data-i18n="f2q">Bolaga IT qiyin bo‘lmaydimi?</summary><p data-i18n="f2a">Yo‘q — kurslar psixolog-metodist tomonidan tushunarli va qiziqarli tuzilgan, yordamchi ustozlar doim yonida.</p></details>
+    <details><summary data-i18n="f3q">COIN nima?</summary><p data-i18n="f3a">Darsdagi faollik va vazifalar uchun beriladigan ichki tangalar. Ularni COIN shop’da sovg‘alarga almashtirish mumkin.</p></details>
+    <details><summary data-i18n="f4q">Bitiruvda nima beriladi?</summary><p data-i18n="f4a">CoddyCamp diplomi — oliygohga kirishda va ishga joylashishda afzallik beradi.</p></details>
+  </div>
+</section>
+
+<!-- CTA / FOOTER -->
+<section class="cta" id="cta">
+  <div class="cta-in">
+    <p class="eyebrow light" data-i18n="l_tag">(08) Boshlaymizmi?</p>
+    <h2 class="cta-t" data-i18n="l_t">Birinchi dars — bepul</h2>
+    <div class="cta-row">
+      <a href="https://coddycamp.uz/" target="_blank" rel="noopener" class="btn-or" data-i18n="l_btn">Ro‘yxatdan o‘tish ↗</a>
+      <a href="tel:+998550550703" class="cta-ph">+998 55 055 07 03</a>
+    </div>
+  </div>
+  <div class="giant" aria-hidden="true" id="giant">CODDYCAMP</div>
+  <footer class="ft">
+    <span>© CoddyCamp IT Akademiyasi</span>
+    <span data-i18n="foot">Parallax konsepti · rasmiy sayt: coddycamp.uz</span>
+    <a href="#hero" data-i18n="top">Yuqoriga ↑</a>
+  </footer>
+</section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
